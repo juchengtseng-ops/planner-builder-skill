@@ -65,3 +65,19 @@ python -I -X utf8 scripts/codex_session.py send --thread <会话名或ID> \
 ## 许可
 
 MIT，见 `LICENSE`。
+
+## 来源与差异
+
+本 skill 提炼自一套正在运行的双 agent 流程，原始文件在项目仓库的 `.project/` 下：
+
+| 来源 | 提取成 |
+|---|---|
+| 协作约定文件（AGENTS.md）的角色分工与写入边界 | `references/roles.md` |
+| `.project/plans/TEMPLATE.md` 的章节结构 | `templates/plan.md`（保持同构，不压缩章节） |
+| 实际 `handoff-*.md` 的写法和当时踩的坑 | `references/handoff-format.md` |
+| `review-N.md` 与回执 JSON 的对照方式 | `references/review-gate.md` |
+| 生产步骤的逐步确认、回执与回滚 | `references/production-steps.md` |
+| 期间真实停点：锁占用、资源抖动、阶段间容器变动、Compose 校验受限、终端编码、清理时的镜像别名 | `references/pitfalls.md` |
+| `tools/codex_session.py` | `scripts/codex_session.py`（仅改仓库定位：git 根目录或 `CODEX_SESSION_REPO_ROOT`，其余逻辑未改） |
+
+差异只有三类：项目名、路径、会话 ID、生产别名、业务 ID 替换为占位符；隐性约定补成了明文章节；驱动脚本改了仓库定位方式。流程本身没有新增规则。
