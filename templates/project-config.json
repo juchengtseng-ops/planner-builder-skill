@@ -1,0 +1,27 @@
+{
+  "_comment": "复制到项目的 .project/harness.json 并按需修改；脚本与交接模板从这里取值。",
+  "repo_root": "F:/path/to/your-repo",
+  "worktree_root": "C:/Users/<you>/.codex/worktrees",
+  "baseline_branch": "prod/baseline-YYYYMMDD",
+  "plans_dir": ".project/plans",
+  "impl_session": {
+    "project": "<Codex Desktop 项目名，通常等于仓库目录名>",
+    "name": "<会话名>",
+    "id": "<session-id，选定后写死>"
+  },
+  "tests": {
+    "backend": "cd backend; ./venv/Scripts/python.exe -m unittest discover -s tests",
+    "frontend_test": "cd frontend; npm.cmd run test",
+    "frontend_build": "cd frontend; npm.cmd run build"
+  },
+  "prod": {
+    "ssh_alias": "<SSH 别名，仅生产步骤使用>",
+    "confirm_each_step": true
+  },
+  "codex": {
+    "bin": "codex",
+    "default_sandbox": "danger-full-access",
+    "approval_policy": "never",
+    "timeout_seconds": 14400
+  }
+}
