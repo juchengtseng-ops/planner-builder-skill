@@ -84,6 +84,6 @@ Claude 的「不写代码」是硬约束：需求再小也走交接，否则评�
 | `references/review-gate.md` | 评审表、证据来源、常见误判 |
 | `references/production-steps.md` | 生产步骤的确认、回执与回滚 |
 | `references/pitfalls.md` | 真实踩过的坑（脱敏） |
-| `templates/` | plan / handoff / review / project-config 模板 |
+| `templates/` | plan / handoff / review / project-config / AGENTS.md |
 | `scripts/codex_session.py` | 驱动脚本：find / send / start |
 | `examples/` | 一个完整需求的走查记录（脱敏） |

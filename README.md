@@ -45,7 +45,7 @@ python -I -X utf8 scripts/codex_session.py send --thread <会话名或ID> \
 | `references/review-gate.md` | 评审表、证据来源、常见误判 |
 | `references/production-steps.md` | 生产步骤的确认、回执、回滚、清理 |
 | `references/pitfalls.md` | 十个真实踩过的坑（脱敏） |
-| `templates/` | plan / handoff / review / project-config |
+| `templates/` | plan / handoff / review / project-config / AGENTS.md |
 | `scripts/codex_session.py` | find / send / start，等一轮跑完返回结果 |
 | `examples/` | 一次前端发布的完整走查（脱敏） |
 
